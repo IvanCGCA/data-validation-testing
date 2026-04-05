@@ -34,8 +34,8 @@ Installation & Execution
 Clone the repository and navigate to the project directory:
 
 ```Bash
-git clone [https://github.com/tu_usuario/tu_repositorio.git](https://github.com/tu_usuario/tu_repositorio.git)
-cd tu_repositorio
+git clone [https://github.com/IvanCGCA/data-validation-testing.git](https://github.com/IvanCGCA/data-validation-testing.git)
+cd data-validation-testing
 ```
 
 Set up the virtual environment and install dependencies:
